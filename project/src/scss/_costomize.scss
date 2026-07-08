@@ -1,0 +1,47 @@
+
+
+
+body{
+
+  
+
+    background-image:linear-gradient(rgb(194, 232, 105),rgb(134, 218, 134),rgb(117, 226, 232),rgb(235, 209, 93))
+}
+
+[required]{
+
+    background:$secondary-color;
+    border:$border;
+
+    color:black;
+}
+
+
+[required]:hover{
+
+    background:rgb(236, 164, 31);
+}
+
+
+h1{
+
+    text-align: center;
+    text-decoration: underline;
+
+    font-weight: 500;
+
+    font-style: italic;
+
+    color:black;
+}
+
+
+.btn:hover{
+
+    background:rgb(201, 233, 112);
+
+    border:3px solid rgb(185, 30, 237);
+
+    color:black;
+
+}
